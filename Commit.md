@@ -7,3 +7,10 @@ Bij een commit geef je een beschrijving: hierin geef je aan waarom je deze veran
 De de Test Driven Development-aanpak (TDD, of ook BDD) gebruik je *kleine stappen*: elke kleine stap komt dan overeen met een commit.
 
 
+=== Commit in git ===
+
+=== Commit in GitHub Desktop ===
+
+=== Commit in Brackets ===
+
+Met behulp van de git-plug-in van Brackets .
