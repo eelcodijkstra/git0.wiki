@@ -8,4 +8,5 @@ Je moet hiervoor de volgende begrippen kennen:
 
 * git *branch*; en de manier waarop je hiermee omgaat in GitHub en GitHub desktop.
 * *master branch*: deze is (volgens afspraak) altijd de officiële en werkende versie; dit is de versie die de gebruikers te zien krijgen. veranderingen hierin mogen alleen als deze getest en goedgekeurd zijn.
+* *commit* - zie [commit](Commit).
 
